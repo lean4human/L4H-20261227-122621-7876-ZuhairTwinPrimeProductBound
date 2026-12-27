@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Three is admitted as a factor for every admissible input.",
+      "clause": "lowerdef",
+      "conclusion": "Exactly the lower members of pairs enter the finite product test.",
+      "definitions": "A lower twin is an integer r prime together with r plus two prime.",
+      "dependencies": "Natural primality and addition give the literal lower-member predicate.",
+      "hypotheses": "The source does not require these lower endpoints to exceed three when forming the product.",
+      "nonvacuity": "The first two lower members are three and five, each satisfying the two prime tests.",
+      "quantifiers": "Every natural candidate in the finite range is tested by two primality predicates.",
+      "scope_and_credit": "The post distinguishes lower and upper members in the second paragraph.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Five is an upper member for the pair starting at three.",
+      "clause": "upperdef",
+      "conclusion": "Lean verifies the equivalence with being two above a lower twin.",
+      "definitions": "An upper twin is prime and has a prime predecessor at distance two.",
+      "dependencies": "The proof uses the minimum value of a natural prime and the subtraction identity.",
+      "hypotheses": "The witness is already prime, so natural subtraction by two is exact.",
+      "nonvacuity": "Thirteen is an upper member for the pair starting at eleven.",
+      "quantifiers": "The upper-member condition is imposed on the selected witness for each input.",
+      "scope_and_credit": "The upper-member definition is the second half of the source's second paragraph.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lower member three itself is excluded as an input but belongs to the product.",
+      "clause": "domain",
+      "conclusion": "For every such p the equality-free interval query requires one witness.",
+      "definitions": "The two tests make p the lower member of an admissible input pair.",
+      "dependencies": "The exact input conditions use natural strict order and ordinary primality.",
+      "hypotheses": "The strict lower threshold applies only to the initial pair.",
+      "nonvacuity": "Five and seven are the first admissible pair and are checked exactly.",
+      "quantifiers": "The target binds every p above three having p and p plus two prime.",
+      "scope_and_credit": "The opening conjecture specifies a first twin prime strictly above three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The witness at the first input is thirteen rather than eleven.",
+      "clause": "upper",
+      "conclusion": "The pair can equivalently be represented by its lower member and its successor at distance two.",
+      "definitions": "It is the upper member q of a later pair rather than the lower member.",
+      "dependencies": "The checked upper-predecessor bridge preserves both prime tests.",
+      "hypotheses": "Both primality tests and both interval comparisons must hold for the same q.",
+      "nonvacuity": "Lean checks that thirteen and eleven are prime in the exact first case.",
+      "quantifiers": "For every admissible input the upper witness is existentially quantified.",
+      "scope_and_credit": "The source asks for a second twin prime as the quantity bounded.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At p equal to five, a witness must exceed seven.",
+      "clause": "larger",
+      "conclusion": "The checked reformulation gives strict growth of lower endpoints.",
+      "definitions": "The comparison places q beyond the upper member of the starting pair.",
+      "dependencies": "The two comparisons of endpoints are equivalent by adding or subtracting two.",
+      "hypotheses": "The later pair cannot be the same pair, and the corresponding lower member is also larger than p.",
+      "nonvacuity": "Thirteen exceeds seven and is checked as an eligible witness.",
+      "quantifiers": "The strict lower bound is applied to the same q as the upper bound.",
+      "scope_and_credit": "Zuhair's conjecture and later comments preserve this strict inequality.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the first admissible input the product contains exactly three and five.",
+      "clause": "product",
+      "conclusion": "The product of lower members strictly below p times p is the same product.",
+      "definitions": "Finset.range of the successor is inclusive of p after the predicate is applied.",
+      "dependencies": "The finite product has one copy of each lower prime by Finset membership.",
+      "hypotheses": "Both three and p occur in the product when p is admissible.",
+      "nonvacuity": "The first strict upper bound uses twice fifteen, which equals thirty.",
+      "quantifiers": "The finite product selects all lower twin primes through the current p.",
+      "scope_and_credit": "The second display in the fixed post factors the current p out explicitly.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At p equal to five, thirteen is strictly below thirty.",
+      "clause": "strict",
+      "conclusion": "The target says some later pair fits; hence the earliest later pair fits whenever this holds.",
+      "definitions": "The bound is twice the finite product of the admissible lower members.",
+      "dependencies": "Lean confirms the exact first case and the consequence for ordinary twin-prime infinitude.",
+      "hypotheses": "The natural product includes the present p and permits no equality at the upper endpoint.",
+      "nonvacuity": "The independent finite replay verifies this strict comparison in all checked cases.",
+      "quantifiers": "The final inequality is strict for each witness, with the same bounded product.",
+      "scope_and_credit": "Zuhair confirmed the strict doubled-product bound in both cited replies.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e5ae48501ccc1628ff76ff3ab0d860759eb8430170d30054b59dc47532fb09a8",
+  "repository": "lean4human/L4H-20261227-122621-7876-ZuhairTwinPrimeProductBound",
+  "reviewer_operation": "site-review-JLxjClR-N7SccMXiJsCaZEdtzPvaLcsr6HzGgqznP8Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The seven clauses account for both pair definitions, the input threshold, the upper witness, the strict comparisons and the inclusive product. The proof of the first case tests the intended boundary. The original closing question is a request to decide the same proposition, and the comparison with the usual conjecture is checked independently.",
+  "source_digest": "89abb63664183b78f1da2a3fd8ceb3c5368a85b15819e76295140a85e99128f4",
+  "target_id": "proposition"
+}

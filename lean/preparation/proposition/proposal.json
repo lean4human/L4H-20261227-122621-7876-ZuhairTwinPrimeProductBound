@@ -1,0 +1,111 @@
+{
+  "clauses": [
+    {
+      "excerpt": "the lower of a twin prime pair",
+      "id": "lowerdef",
+      "lean_fragment": "r.Prime ∧ (r + 2).Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the upper of a twin prime pair",
+      "id": "upperdef",
+      "lean_fragment": "q.Prime ∧ (q - 2).Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "given any first twin prime $p>3$",
+      "id": "domain",
+      "lean_fragment": "∀ p : Nat, 3 < p → p.Prime → (p + 2).Prime →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "there exist a second twin prime",
+      "id": "upper",
+      "lean_fragment": "∃ q : Nat, q.Prime ∧ (q - 2).Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$q > p+2$",
+      "id": "larger",
+      "lean_fragment": "p + 2 < q",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "product of all first twin primes up to $p$",
+      "id": "product",
+      "lean_fragment": "∏ r ∈ Finset.range (p + 1) with r.Prime ∧ (r + 2).Prime, r",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "q < 2 \\times a_1 \\times \\ldots \\times a_n \\times p",
+      "id": "strict",
+      "lean_fragment": "q < 2 * zuhairTwinProduct p",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-aba5b4336f359cfa5bb826854f5f606e902ae048",
+  "reading": {
+    "en": {
+      "contribution": "Infinitely many pairs would guarantee a later pair. This question asks how far one must look and gives a finite interval to test for each starting pair.",
+      "credit": "Zuhair proposed the bound on Mathematics Stack Exchange. In replies to mihaild and Keith Backman, Zuhair clarified which members enter the product and where the strict upper bound applies.",
+      "motivation": "Start with five and seven. The smaller members seen so far are three and five. Twice their product is thirty, and the next pair ends at thirteen.",
+      "statement": "Let $p>3$ be a prime such that $p+2$ is prime. Must there exist a prime $q$ with $q-2$ prime and\n$$p+2<q<2\\prod_{\\substack{r\\le p\\\\ r,\\ r+2\\ \\mathrm{prime}}}r\\,?$$",
+      "title": "A product bound for the next pair of twin primes"
+    },
+    "zh": {
+      "contribution": "孪生素数有无穷多对就能保证后面还有一对。这道题进一步问要找多远，并为每个起点给出一个可以逐一检验的有限区间。",
+      "credit": "Zuhair 在 Mathematics Stack Exchange 提出猜想，并在回复 mihaild 和 Keith Backman 时说明了乘积中应取哪些数，以及严格上界约束哪一项。",
+      "motivation": "从五和七这一对看起。此前和当前两对中的较小项是三和五，乘积的两倍是三十。下一对的较大项是十三，确实小于三十。",
+      "statement": "设 $p>3$ 为素数，且 $p+2$ 也是素数。是否必有素数 $q$，使得 $q-2$ 也是素数，且\n$$p+2<q<2\\prod_{\\substack{r\\le p\\\\ r,\\ r+2\\ \\text{均为素数}}}r\\,?$$",
+      "title": "用较小项的连乘积估计下一对孪生素数的上界"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-122621-7876-ZuhairTwinPrimeProductBound",
+  "review_scope": {
+    "boundary_cases": "The restriction excludes three as input but retains it as a factor. Five can be a larger and a smaller member. The range includes the given starting prime exactly once. Both inequalities are strict. Subtraction is exact because the witness exceeds the starting prime plus two.",
+    "correspondence": {
+      "conclusion": "A later pair has its larger member strictly below twice the product.",
+      "correspondence": "Primality at an index and two above it selects the smaller members. Primality at the witness and two below it selects a larger member. The final factor in the expanded product is included by taking the range one beyond the starting prime.",
+      "definitions": "All endpoints are natural numbers. The finite product ranges over the smaller members of twin prime pairs up to and including the given smaller member.",
+      "hypotheses": "The starting prime exceeds three and its successor at distance two is prime.",
+      "reviewer": "site-review-JLxjClR-N7SccMXiJsCaZEdtzPvaLcsr6HzGgqznP8Y",
+      "scope": "The restriction excludes three as input but retains it as a factor. Five can be a larger and a smaller member. The range includes the given starting prime exactly once. Both inequalities are strict. Subtraction is exact because the witness exceeds the starting prime plus two.",
+      "source_statement": "Let $p>3$ be a prime such that $p+2$ is prime. Must there exist a prime $q$ with $q-2$ prime and\n$$p+2<q<2\\prod_{\\substack{r\\le p\\\\ r,\\ r+2\\ \\mathrm{prime}}}r\\,?$$"
+    },
+    "dependencies": "Natural numbers, primality and finite products.",
+    "domains": "All endpoints are natural numbers. The finite product ranges over the smaller members of twin prime pairs up to and including the given smaller member.",
+    "nonvacuity": "Five and seven give an admissible input. The witness thirteen ends the pair starting at eleven and is strictly between seven and thirty.",
+    "preparer": "site-publication-aba5b4336f359cfa5bb826854f5f606e902ae048",
+    "reviewer": "site-review-JLxjClR-N7SccMXiJsCaZEdtzPvaLcsr6HzGgqznP8Y",
+    "source_sha256": "89abb63664183b78f1da2a3fd8ceb3c5368a85b15819e76295140a85e99128f4",
+    "target_digest": "d2a20b68a28d7e4b722f2ae72f06cda9519d76f54b06986c4dbfae05435b76be"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zuhair"
+    ],
+    "locator": "Mathematics Stack Exchange 4934735, initial revision, opening four paragraphs including both definitions and the two formulations of the bound. The closing block quotation asks about its negation.",
+    "path": "README.md",
+    "prior_credit": "Zuhair proposed the bound on Mathematics Stack Exchange. In replies to mihaild and Keith Backman, Zuhair clarified which members enter the product and where the strict upper bound applies.",
+    "revision": "aba5b4336f359cfa5bb826854f5f606e902ae048",
+    "sha256": "89abb63664183b78f1da2a3fd8ceb3c5368a85b15819e76295140a85e99128f4"
+  },
+  "source_digest": "89abb63664183b78f1da2a3fd8ceb3c5368a85b15819e76295140a85e99128f4",
+  "sources": {
+    "README.md": {
+      "sha256": "89abb63664183b78f1da2a3fd8ceb3c5368a85b15819e76295140a85e99128f4"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\nimport Mathlib.Data.Finset.Range\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\n\ndef zuhairTwinProduct (p : Nat) : Nat :=\n  ∏ r ∈ Finset.range (p + 1) with r.Prime ∧ (r + 2).Prime, r\n\ndef wishpool_target_prop : Prop :=\n  ∀ p : Nat, 3 < p → p.Prime → (p + 2).Prime →\n    ∃ q : Nat, q.Prime ∧ (q - 2).Prime ∧\n      p + 2 < q ∧ q < 2 * zuhairTwinProduct p\n",
+    "state": "preparing",
+    "target_digest": "d2a20b68a28d7e4b722f2ae72f06cda9519d76f54b06986c4dbfae05435b76be"
+  },
+  "target_id": "proposition"
+}
