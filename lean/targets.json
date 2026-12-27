@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-122621-7876-ZuhairTwinPrimeProductBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d2a20b68a28d7e4b722f2ae72f06cda9519d76f54b06986c4dbfae05435b76be",
+      "source": {
+        "revision": "aba5b4336f359cfa5bb826854f5f606e902ae048",
+        "path": "README.md",
+        "sha256": "89abb63664183b78f1da2a3fd8ceb3c5368a85b15819e76295140a85e99128f4",
+        "authors": [
+          "Zuhair"
+        ],
+        "locator": "Mathematics Stack Exchange 4934735, initial revision, opening four paragraphs including both definitions and the two formulations of the bound. The closing block quotation asks about its negation.",
+        "prior_credit": "Zuhair proposed the bound on Mathematics Stack Exchange. In replies to mihaild and Keith Backman, Zuhair clarified which members enter the product and where the strict upper bound applies."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $p>3$ be a prime such that $p+2$ is prime. Must there exist a prime $q$ with $q-2$ prime and\n$$p+2<q<2\\prod_{\\substack{r\\le p\\\\ r,\\ r+2\\ \\mathrm{prime}}}r\\,?$$",
+          "title": "A product bound for the next pair of twin primes",
+          "value": "Infinitely many pairs would guarantee a later pair. This question asks how far one must look and gives a finite interval to test for each starting pair."
+        },
+        "zh": {
+          "statement": "设 $p>3$ 为素数，且 $p+2$ 也是素数。是否必有素数 $q$，使得 $q-2$ 也是素数，且\n$$p+2<q<2\\prod_{\\substack{r\\le p\\\\ r,\\ r+2\\ \\text{均为素数}}}r\\,?$$",
+          "title": "用较小项的连乘积估计下一对孪生素数的上界",
+          "value": "孪生素数有无穷多对就能保证后面还有一对。这道题进一步问要找多远，并为每个起点给出一个可以逐一检验的有限区间。"
+        }
+      }
+    }
+  }
 }
