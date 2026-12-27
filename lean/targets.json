@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "d2a20b68a28d7e4b722f2ae72f06cda9519d76f54b06986c4dbfae05435b76be",
-      "source": {
-        "revision": "aba5b4336f359cfa5bb826854f5f606e902ae048",
-        "path": "README.md",
-        "sha256": "89abb63664183b78f1da2a3fd8ceb3c5368a85b15819e76295140a85e99128f4",
-        "authors": [
-          "Zuhair"
-        ],
-        "locator": "Mathematics Stack Exchange 4934735, initial revision, opening four paragraphs including both definitions and the two formulations of the bound. The closing block quotation asks about its negation.",
-        "prior_credit": "Zuhair proposed the bound on Mathematics Stack Exchange. In replies to mihaild and Keith Backman, Zuhair clarified which members enter the product and where the strict upper bound applies."
-      },
       "reading": {
         "en": {
           "statement": "Let $p>3$ be a prime such that $p+2$ is prime. Must there exist a prime $q$ with $q-2$ prime and\n$$p+2<q<2\\prod_{\\substack{r\\le p\\\\ r,\\ r+2\\ \\mathrm{prime}}}r\\,?$$",
@@ -35,7 +23,43 @@
           "title": "用较小项的连乘积估计下一对孪生素数的上界",
           "value": "孪生素数有无穷多对就能保证后面还有一对。这道题进一步问要找多远，并为每个起点给出一个可以逐一检验的有限区间。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The restriction excludes three as input but retains it as a factor. Five can be a larger and a smaller member. The range includes the given starting prime exactly once. Both inequalities are strict. Subtraction is exact because the witness exceeds the starting prime plus two.",
+        "correspondence": {
+          "conclusion": "A later pair has its larger member strictly below twice the product.",
+          "correspondence": "Primality at an index and two above it selects the smaller members. Primality at the witness and two below it selects a larger member. The final factor in the expanded product is included by taking the range one beyond the starting prime.",
+          "definitions": "All endpoints are natural numbers. The finite product ranges over the smaller members of twin prime pairs up to and including the given smaller member.",
+          "hypotheses": "The starting prime exceeds three and its successor at distance two is prime.",
+          "reviewer": "site-review-JLxjClR-N7SccMXiJsCaZEdtzPvaLcsr6HzGgqznP8Y",
+          "scope": "The restriction excludes three as input but retains it as a factor. Five can be a larger and a smaller member. The range includes the given starting prime exactly once. Both inequalities are strict. Subtraction is exact because the witness exceeds the starting prime plus two.",
+          "source_statement": "Let $p>3$ be a prime such that $p+2$ is prime. Must there exist a prime $q$ with $q-2$ prime and\n$$p+2<q<2\\prod_{\\substack{r\\le p\\\\ r,\\ r+2\\ \\mathrm{prime}}}r\\,?$$"
+        },
+        "dependencies": "Natural numbers, primality and finite products.",
+        "domains": "All endpoints are natural numbers. The finite product ranges over the smaller members of twin prime pairs up to and including the given smaller member.",
+        "evidence": {
+          "audit_sha256": "1468feda54ecb0311002be4e96a41db885b363d5277de9c78c6cd7c076309743",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e5ae48501ccc1628ff76ff3ab0d860759eb8430170d30054b59dc47532fb09a8"
+        },
+        "nonvacuity": "Five and seven give an admissible input. The witness thirteen ends the pair starting at eleven and is strictly between seven and thirty.",
+        "preparer": "site-publication-aba5b4336f359cfa5bb826854f5f606e902ae048",
+        "reviewer": "site-review-JLxjClR-N7SccMXiJsCaZEdtzPvaLcsr6HzGgqznP8Y",
+        "source_sha256": "89abb63664183b78f1da2a3fd8ceb3c5368a85b15819e76295140a85e99128f4",
+        "target_digest": "d2a20b68a28d7e4b722f2ae72f06cda9519d76f54b06986c4dbfae05435b76be"
+      },
+      "source": {
+        "authors": [
+          "Zuhair"
+        ],
+        "locator": "Mathematics Stack Exchange 4934735, initial revision, opening four paragraphs including both definitions and the two formulations of the bound. The closing block quotation asks about its negation.",
+        "path": "README.md",
+        "prior_credit": "Zuhair proposed the bound on Mathematics Stack Exchange. In replies to mihaild and Keith Backman, Zuhair clarified which members enter the product and where the strict upper bound applies.",
+        "revision": "aba5b4336f359cfa5bb826854f5f606e902ae048",
+        "sha256": "89abb63664183b78f1da2a3fd8ceb3c5368a85b15819e76295140a85e99128f4"
+      },
+      "state": "ready",
+      "target_digest": "d2a20b68a28d7e4b722f2ae72f06cda9519d76f54b06986c4dbfae05435b76be"
     }
   }
 }
